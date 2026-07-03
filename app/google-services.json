@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "423483326710",
+    "project_id": "ananya-f6ff7",
+    "storage_bucket": "ananya-f6ff7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:423483326710:android:eac1730ea30f4db4e62cd7",
+        "android_client_info": {
+          "package_name": "com.example.ananya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7pL5hNwbSMs_yE6lQlO6BcjqiVSqpjsw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
